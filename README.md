@@ -4,7 +4,7 @@
 
 Welcome to **VPSLab Free Proxy List**, a repository dedicated to providing continuously updated lists of free proxy servers from around the world. Whether you need proxies for web scraping, bypassing geo-restrictions, or anonymous browsing, we've got you covered.
 
-**Last updated:** `2026-12-26 00:59 UTC` | **Total files:** 16
+**Last updated:** `2026-12-26 01:14 UTC` | **Total files:** 16
 
 ---
 
@@ -31,26 +31,26 @@ If you find this project helpful:
 
 ## 💡 Proxy File Index
 
-**Last updated:** `2026-12-26 00:59 UTC`
+**Last updated:** `2026-12-26 01:14 UTC`
 
 | File | Protocol | SSL | Anonymity | Count |
 |------|----------|-----|-----------|-------|
-| [📄 http_all.txt](./http_all.txt) | `http` | `all` | `all` | **980** |
-| [📄 http_ssl.txt](./http_ssl.txt) | `http` | `yes` | `all` | **336** |
-| [📄 http_nossl.txt](./http_nossl.txt) | `http` | `no` | `all` | **718** |
-| [📄 http_elite.txt](./http_elite.txt) | `http` | `all` | `elite` | **184** |
+| [📄 http_all.txt](./http_all.txt) | `http` | `all` | `all` | **1016** |
+| [📄 http_ssl.txt](./http_ssl.txt) | `http` | `yes` | `all` | **327** |
+| [📄 http_nossl.txt](./http_nossl.txt) | `http` | `no` | `all` | **695** |
+| [📄 http_elite.txt](./http_elite.txt) | `http` | `all` | `elite` | **191** |
 | [📄 http_anonymous.txt](./http_anonymous.txt) | `http` | `all` | `anonymous` | **30** |
-| [📄 http_transparent.txt](./http_transparent.txt) | `http` | `all` | `transparent` | **830** |
-| [📄 http_ssl_elite.txt](./http_ssl_elite.txt) | `http` | `yes` | `elite` | **67** |
-| [📄 http_ssl_anonymous.txt](./http_ssl_anonymous.txt) | `http` | `yes` | `anonymous` | **7** |
-| [📄 socks4_all.txt](./socks4_all.txt) | `socks4` | `all` | `all` | **300** |
-| [📄 socks5_all.txt](./socks5_all.txt) | `socks5` | `all` | `all` | **436** |
-| [📄 all_proxies.txt](./all_proxies.txt) | `all` | `all` | `all` | **1757** |
-| [📄 all_elite.txt](./all_elite.txt) | `all` | `all` | `elite` | **900** |
-| [📄 all_anonymous.txt](./all_anonymous.txt) | `all` | `all` | `anonymous` | **31** |
-| [📄 all_transparent.txt](./all_transparent.txt) | `all` | `all` | `transparent` | **831** |
-| [📄 all_ssl.txt](./all_ssl.txt) | `all` | `yes` | `all` | **1042** |
-| [📄 all_ssl_elite.txt](./all_ssl_elite.txt) | `all` | `yes` | `elite` | **780** |
+| [📄 http_transparent.txt](./http_transparent.txt) | `http` | `all` | `transparent` | **803** |
+| [📄 http_ssl_elite.txt](./http_ssl_elite.txt) | `http` | `yes` | `elite` | **56** |
+| [📄 http_ssl_anonymous.txt](./http_ssl_anonymous.txt) | `http` | `yes` | `anonymous` | **11** |
+| [📄 socks4_all.txt](./socks4_all.txt) | `socks4` | `all` | `all` | **278** |
+| [📄 socks5_all.txt](./socks5_all.txt) | `socks5` | `all` | `all` | **470** |
+| [📄 all_proxies.txt](./all_proxies.txt) | `all` | `all` | `all` | **1799** |
+| [📄 all_elite.txt](./all_elite.txt) | `all` | `all` | `elite` | **941** |
+| [📄 all_anonymous.txt](./all_anonymous.txt) | `all` | `all` | `anonymous` | **30** |
+| [📄 all_transparent.txt](./all_transparent.txt) | `all` | `all` | `transparent` | **791** |
+| [📄 all_ssl.txt](./all_ssl.txt) | `all` | `yes` | `all` | **1073** |
+| [📄 all_ssl_elite.txt](./all_ssl_elite.txt) | `all` | `yes` | `elite` | **806** |
 
 ---
 
