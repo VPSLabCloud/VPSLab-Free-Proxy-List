@@ -1,7 +1,10 @@
-# Updated Proxies: 2027-01-02 08:22 UTC
+# Updated Proxies: 2027-01-02 08:37 UTC
 # Protocol: http | SSL: yes | Anonymity: anonymous
 # Powered by VPSLab Cloud Hosting: https://vpslab.cloud
 
+109.122.203.91:3128
 103.165.41.114:3128
-139.59.250.60:8888
-20.216.216.194:3128
+138.186.23.21:999
+194.224.186.252:8000
+161.35.18.102:3128
+138.252.98.245:8080
